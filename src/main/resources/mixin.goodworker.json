@@ -1,0 +1,12 @@
+{
+    "required": true,
+    "package": "com.yueyingiop.goodworker.mixin",
+    "compatibilityLevel": "JAVA_17",
+    "refmap": "goodworker.refmap.json",
+    "mixins": [
+        "BasinBlockEntityMixin"
+    ],
+    "client": [
+    ],
+    "minVersion": "0.8.5"
+}
