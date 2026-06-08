@@ -1,0 +1,28 @@
+{
+    "item.goodworker.handheld_table": "Handheld Table",
+    "tooltip.item.minecraft.stick.line1": "Test",
+    "tooltip.block.minecraft.grass_block.line1": "Grass Block",
+
+    "tooltip.item.goodworker.handheld_table.line1": "Used to associate a work block, allowing remote access",
+    "tooltip.item.goodworker.handheld_table.line2": "Two association modes:",
+    "tooltip.item.goodworker.handheld_table.line3": "  1. Binding Mode: For blocks with block entities (e.g., Furnace)",
+    "tooltip.item.goodworker.handheld_table.line4": "     Pros: Can handle recipes, can store items",
+    "tooltip.item.goodworker.handheld_table.line5": "     Cons: Strongly tied to the block; becomes invalid if the block is destroyed; dimension-locked",
+    "tooltip.item.goodworker.handheld_table.line6": "  2. Learning Mode: For blocks that don't rely on block entities for logic (e.g., Crafting Table)",
+    "tooltip.item.goodworker.handheld_table.line7": "     Pros: Works even if the block doesn't exist; not dimension-restricted",
+    "tooltip.item.goodworker.handheld_table.line8": "     Cons: Cannot store items or handle recipes with progress",
+    
+    "tooltip.item.handheld_table.bound_block": "Bound to [%s]",
+    "tooltip.item.handheld_table.click_detection": "Not pointing at any block",
+    "tooltip.item.handheld_table.register_detection": "Failed to get block registry name",
+    "tooltip.item.handheld_table.bind": "Bound %s at [%s]",
+    "tooltip.item.handheld_table.learn": "Learned %s",
+    "tooltip.item.handheld_table.unbind": "%s, NBT cleared",
+    "tooltip.item.handheld_table.unbind.invalid": "Bound block is invalid",
+    "tooltip.item.handheld_table.unbind.not_exist": "Bound block does not exist",
+    "tooltip.item.handheld_table.unbind.incomplete": "Binding data incomplete, please rebind",
+    "tooltip.item.handheld_table.unbind.cross_dimension": "Cannot open across dimensions, please rebind",
+    "tooltip.item.handheld_table.unbind.not_loaded": "Bound block chunk not loaded",
+    "tooltip.item.handheld_table.unbind.no_menu": "Bound block cannot open menu, binding cleared",
+    "tooltip.item.handheld_table.unbind.not_supported": "This block does not support virtual menu"
+}

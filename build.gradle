@@ -134,6 +134,8 @@ dependencies {
     runtimeOnly(fg.deobf("mezz.jei:jei-${minecraft_version}-forge:${jei_version}"))
 
     implementation fg.deobf("curse.maven:create-328085:7178761") // 机械动力
+    implementation fg.deobf("curse.maven:geckolib-388172:7553267") // GeckoLib
+    implementation fg.deobf("curse.maven:biomancy-492939:7417643") // 血肉重铸
 
 
     // 使用 Mixin

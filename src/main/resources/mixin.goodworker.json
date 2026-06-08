@@ -4,7 +4,14 @@
     "compatibilityLevel": "JAVA_17",
     "refmap": "goodworker.refmap.json",
     "mixins": [
-        "BasinBlockEntityMixin"
+        "AbstractContainerMenuMixin",
+        "AbstractFurnaceMenuMixin",
+        "BasinBlockEntityMixin",
+        "BrewingStandMenuMixin",
+        "ChestMenuMixin",
+        "EntityMixin",
+        "ItemCombinerMenuMixin",
+        "ShulkerBoxMenuMixin"
     ],
     "client": [
     ],

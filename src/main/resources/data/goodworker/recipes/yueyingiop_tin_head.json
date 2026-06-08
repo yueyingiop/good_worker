@@ -1,0 +1,22 @@
+{
+    "type": "goodworker:custom_shaped",
+    "category": "misc",
+    "pattern": [
+        "F",
+        "T"
+    ],
+    "key": {
+        "F": {
+            "item": "minecraft:fishing_rod"
+        },
+        "T": {
+            "item": "minecraft:tropical_fish"
+        }
+    },
+    "result": {
+        "item": "minecraft:player_head",
+        "nbt":"{SkullOwner:{Id:[I;-409012871,-1591262286,-1802071212,1735815404],Name:\"yueyingiop\",Properties:{textures:[{Signature:\"X9LQ6nNum9qTXmkZ/On592uuGfYAywpxtPn5szxzSbOgkEchAX6GD7K+YDhtTET9v2fYLBJt33sO8sqUsI3tyVVwKQ4s14B4Hyv3QaRa2ysL7I5/iMPuwqdXpeL7+sEBCqixsPCqK0CNld+PjByrqF/Fl3CSWSaO7Z48HC7jpIFIe0MOUZqe2iPahFWhD/sDhFXxXpzSpryVy85KcZEHm+30VgXyU49x5vtfqh5nEeM82tNKEqK/oVxyixzVxKa1wIDGiSlc49IkUq/dRoXUpf1bvcKu2CGsiSGxwkmNovu725504J/VVTLCTnF6kEc7BKlEk/jI9kbbeVWNfhHmqL6wIjweFLLwVnHeu3AI+CRjOpbyevQ4iVu8xgD+AR4+xc+Wq9bdcGsIYdbDMNyx9OfB6/eqv0hCO88Cd11NofHwneyW87RSZsO4xUF72hkyXCR2lMo71YN45QN/vwbj7TT5ItfbuXio1WoILFasb3++90WvRAKM+kC7gOxCbGE93f2CWjJObjUXzI9nT9fiSoNlicemPa6/ecGpncVt+4alRPaEixBnJO49w1mE/PgoRmPZSyFI20yoO8pXJu2n/d2ZxOPYiYADQ6a/fRDu+aFYR48HHForl4zoqExyWyDK2yZVaX1Q50SJYOy7OtawrVQ7Q42v3B/5sMmzS21Bb6A=\",Value:\"ewogICJ0aW1lc3RhbXAiIDogMTc4MDc2NDY3Njc4MywKICAicHJvZmlsZUlkIiA6ICJlNzllZjU3OWExMjc0M2IyOTQ5NjkzNTQ2Nzc2NzBlYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJ5dWV5aW5naW9wIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2M2OTRmMmNlNGY3YTQyZTU5OGQ0MDBjMTY0ZDliNjhlZDcwMjhlM2JiOGEzYmRmZmM0OWJiMDAxODVmNmJmMDkiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfSwKICAgICJDQVBFIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hZmQ1NTNiMzkzNThhMjRlZGZlM2I4YTlhOTM5ZmE1ZmE0ZmFhNGQ5YTljM2Q2YWY4ZWFmYjM3N2ZhMDVjMmJiIgogICAgfQogIH0KfQ==\"}]}}}",
+        "count": 1
+    },
+    "show_notification": false
+}

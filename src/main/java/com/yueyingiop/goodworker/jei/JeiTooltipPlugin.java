@@ -9,7 +9,6 @@ import mezz.jei.api.IModPlugin;
 import mezz.jei.api.JeiPlugin;
 import mezz.jei.api.constants.VanillaTypes;
 import mezz.jei.api.registration.IRecipeRegistration;
-import mezz.jei.api.runtime.IIngredientManager;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
@@ -31,10 +30,9 @@ public class JeiTooltipPlugin implements IModPlugin {
     
     @Override
     public void registerRecipes(IRecipeRegistration registration) {
-        IIngredientManager ingredientManager = registration.getJeiHelpers().getIngredientManager();
-        List<ItemStack> allItemStacks = new ArrayList<>(ingredientManager.getAllItemStacks());
 
-        for (ItemStack stack : allItemStacks) {
+        for (Item item : ForgeRegistries.ITEMS.getValues()) {
+            ItemStack stack = new ItemStack(item);
             List<Component> tooltipLines = new ArrayList<>();
             
             // 添加物品本身的描述 (tooltip.item.*)
@@ -42,6 +40,8 @@ public class JeiTooltipPlugin implements IModPlugin {
 
             // 如果该物品对应一个方块，添加方块的描述 (tooltip.block.*)
             addBlockTooltip(stack, tooltipLines);
+            // GoodWorker.LOGGER.info("[GoodWorker DEBUG] Adding tooltip for item: " + stack.getItem().getDescription());
+            // GoodWorker.LOGGER.info("[GoodWorker DEBUG] tooltipLines: " + tooltipLines);
 
             if (!tooltipLines.isEmpty()) {
                 // 将多行文本添加到 JEI 信息区域

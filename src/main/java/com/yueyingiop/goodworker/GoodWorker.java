@@ -13,6 +13,9 @@ import net.minecraftforge.registries.DeferredRegister;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
+import com.yueyingiop.goodworker.item.RegistryItems;
+import com.yueyingiop.goodworker.recipes.RegistryRecipe;
+
 @Mod(GoodWorker.MODID)
 public class GoodWorker
 {
@@ -36,6 +39,8 @@ public class GoodWorker
         IEventBus modEventBus = context.getModEventBus();
 
         CREATIVE_MODE_TABS.register(modEventBus);
+        RegistryItems.ITEMS.register(modEventBus);
+        RegistryRecipe.RECIPE_SERIALIZERS.register(modEventBus);
 
         MinecraftForge.EVENT_BUS.register(this);
 

@@ -1,0 +1,29 @@
+{
+    "item.goodworker.handheld_table": "便携台",
+    "tooltip.item.minecraft.stick.line1": "测试",
+    "tooltip.block.minecraft.grass_block.line1": "草方块",
+
+    "tooltip.item.goodworker.handheld_table.line1": "用于关联工作方块, 使其可以远程访问",
+    "tooltip.item.goodworker.handheld_table.line2": "有两种关联方式:",
+    "tooltip.item.goodworker.handheld_table.line3": "  1.绑定模式: 应用于存在方块实体的方块(如:熔炉)",
+    "tooltip.item.goodworker.handheld_table.line4": "    优点: 可以处理配方, 可以存储",
+    "tooltip.item.goodworker.handheld_table.line5": "    缺点: 和方块强关联,方块消失则失效; 并且限定维度",
+    "tooltip.item.goodworker.handheld_table.line6": "  2.学习模式: 适用于不依靠方块实体处理逻辑的方块(如:工作台)",
+    "tooltip.item.goodworker.handheld_table.line7": "    优点: 对应方块不存在也可以使用; 不受维度限制",
+    "tooltip.item.goodworker.handheld_table.line8": "    缺点: 不能存储物品和处理具有进度的配方",
+    
+    "tooltip.item.handheld_table.bound_block": "已绑定 [%s]",
+    "tooltip.item.handheld_table.click_detection": "未对准任何方块",
+    "tooltip.item.handheld_table.register_detection": "无法获取方块注册名",
+    "tooltip.item.handheld_table.bind": "已绑定 %s 于 [%s]",
+    "tooltip.item.handheld_table.learn": "已学习 %s",
+    "tooltip.item.handheld_table.unbind": "%s，已清除nbt",
+    "tooltip.item.handheld_table.unbind.invalid": "绑定的方块无效",
+    "tooltip.item.handheld_table.unbind.not_exist": "绑定的方块不存在",
+    "tooltip.item.handheld_table.unbind.incomplete": "绑定数据不完整，请重新绑定",
+    "tooltip.item.handheld_table.unbind.cross_dimension": "跨维度无法打开，请重新绑定",
+    "tooltip.item.handheld_table.unbind.not_loaded": "绑定的方块区块未加载",
+    "tooltip.item.handheld_table.unbind.no_menu": "绑定的方块无法打开菜单，已清除绑定",
+    "tooltip.item.handheld_table.unbind.not_supported": "该方块不支持虚拟菜单"
+    
+}
