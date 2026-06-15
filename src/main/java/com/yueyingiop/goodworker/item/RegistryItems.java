@@ -1,9 +1,11 @@
 package com.yueyingiop.goodworker.item;
 
 import com.yueyingiop.goodworker.GoodWorker;
+import com.yueyingiop.goodworker.block.RegistryBlocks;
 
 import net.minecraft.world.inventory.CraftingMenu;
 import net.minecraft.world.inventory.SmithingMenu;
+import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
@@ -36,5 +38,11 @@ public class RegistryItems {
             "handheld_table",
             new Item.Properties().stacksTo(1),
             null
+        ));
+
+    public static final RegistryObject<Item> TEMPLATE_CHEST = 
+        ITEMS.register("template_chest", () -> new BlockItem(
+            RegistryBlocks.TEMPLATE_CHEST.get(),
+            new Item.Properties()
         ));
 }

@@ -1,5 +1,7 @@
 {
     "item.goodworker.handheld_table": "便携台",
+    "block.goodworker.template_chest": "模板箱",
+    "container.goodworker.template_chest": "模板箱",
     "tooltip.item.minecraft.stick.line1": "测试",
     "tooltip.block.minecraft.grass_block.line1": "草方块",
 
@@ -12,6 +14,10 @@
     "tooltip.item.goodworker.handheld_table.line7": "    优点: 对应方块不存在也可以使用; 不受维度限制",
     "tooltip.item.goodworker.handheld_table.line8": "    缺点: 不能存储物品和处理具有进度的配方",
     
+    "tooltip.block.goodworker.template_chest.line1": "可以存储12*9的物品",
+    "tooltip.block.goodworker.template_chest.line2": "可以通过工作台或锻造台访问内容",
+    "tooltip.block.goodworker.template_chest.line3": "每个工作台或锻造台可以检测两个<模板箱>",
+
     "tooltip.item.handheld_table.bound_block": "已绑定 [%s]",
     "tooltip.item.handheld_table.click_detection": "未对准任何方块",
     "tooltip.item.handheld_table.register_detection": "无法获取方块注册名",

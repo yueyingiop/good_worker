@@ -1,7 +1,10 @@
 package com.yueyingiop.goodworker.util;
 
 import com.yueyingiop.goodworker.GoodWorker;
+import com.yueyingiop.goodworker.client.menu.RegistryMenuTypes;
+import com.yueyingiop.goodworker.client.screen.TemplateChestScreen;
 
+import net.minecraft.client.gui.screens.MenuScreens;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
@@ -11,6 +14,8 @@ import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 public class ClientSetup {
     @SubscribeEvent
     public static void onClientSetup(FMLClientSetupEvent event) {
-        
+        event.enqueueWork(() -> {
+            MenuScreens.register(RegistryMenuTypes.TEMPLATE_CHEST.get(), TemplateChestScreen::new);
+        });
     }
 }

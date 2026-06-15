@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "minecraft:diamond"
+  },
+  "base": {
+    "item": "minecraft:smithing_table"
+  },
+  "result": {
+    "item": "goodworker:template_chest"
+  },
+  "template": {
+    "item": "minecraft:chest"
+  }
+}

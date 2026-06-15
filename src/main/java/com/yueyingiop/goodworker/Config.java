@@ -3,6 +3,7 @@ package com.yueyingiop.goodworker;
 import java.util.List;
 
 import net.minecraftforge.common.ForgeConfigSpec;
+import net.minecraftforge.common.ForgeConfigSpec.BooleanValue;
 import net.minecraftforge.common.ForgeConfigSpec.IntValue;
 import net.minecraftforge.fml.common.Mod;
 
@@ -16,8 +17,10 @@ public class Config
     public static final IntValue BASIN_TANK_CAPACITY;
     public static final ForgeConfigSpec.ConfigValue<Boolean> DROP_CONVERT;
     public static final ForgeConfigSpec.ConfigValue<List<? extends String>> LOOTS;
+    public static final BooleanValue FLARE;
 
     static { 
+        //#region Basin
         BUILDER.push("Basin");
         BASIN_TANK_FLUID_COUNT = BUILDER
             .comment("工作盆可以装载几种流体")
@@ -31,7 +34,9 @@ public class Config
         
         BUILDER.pop();
 
+        //#endregion
 
+        //#region Loot
         BUILDER.push("Loot");
 
         DROP_CONVERT = BUILDER
@@ -61,6 +66,14 @@ public class Config
                     ),
                     obj -> obj instanceof String && ((String)obj).contains("|")
                 );
+        BUILDER.pop();
+
+        //#endregion
+        BUILDER.push("Other");
+        FLARE = BUILDER
+            .comment("是否启用'isolation'彩蛋")
+            .comment("Enable the 'isolation' easter egg")
+            .define("Isolation", true);
         BUILDER.pop();
     }
 

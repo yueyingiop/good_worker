@@ -1,5 +1,7 @@
 {
     "item.goodworker.handheld_table": "Handheld Table",
+    "block.goodworker.template_chest": "Template Chest",
+    "container.goodworker.template_chest": "Template Chest",
     "tooltip.item.minecraft.stick.line1": "Test",
     "tooltip.block.minecraft.grass_block.line1": "Grass Block",
 
@@ -12,6 +14,10 @@
     "tooltip.item.goodworker.handheld_table.line7": "     Pros: Works even if the block doesn't exist; not dimension-restricted",
     "tooltip.item.goodworker.handheld_table.line8": "     Cons: Cannot store items or handle recipes with progress",
     
+    "tooltip.block.goodworker.template_chest.line1": "Can store 12×9 items",
+    "tooltip.block.goodworker.template_chest.line2": "Can be accessed via crafting table or smithing table",
+    "tooltip.block.goodworker.template_chest.line3": "Each crafting table or smithing table can detect up to two Template Chests",
+
     "tooltip.item.handheld_table.bound_block": "Bound to [%s]",
     "tooltip.item.handheld_table.click_detection": "Not pointing at any block",
     "tooltip.item.handheld_table.register_detection": "Failed to get block registry name",

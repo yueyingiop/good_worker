@@ -11,9 +11,15 @@
         "ChestMenuMixin",
         "EntityMixin",
         "ItemCombinerMenuMixin",
-        "ShulkerBoxMenuMixin"
+        "ShulkerBoxMenuMixin",
+
+        "IScreenInvoker",
+        "AbstractContainerScreenAccessor"
     ],
     "client": [
+        "CraftingScreenMixin",
+        "SmithingScreenMixin",
+        "LevelRendererMixin"
     ],
     "minVersion": "0.8.5"
 }
