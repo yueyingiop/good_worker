@@ -13,7 +13,6 @@
         "ItemCombinerMenuMixin",
         "ShulkerBoxMenuMixin",
 
-        "IScreenInvoker",
         "AbstractContainerScreenAccessor"
     ],
     "client": [

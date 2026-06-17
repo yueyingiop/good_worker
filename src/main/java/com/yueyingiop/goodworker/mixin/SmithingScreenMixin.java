@@ -222,7 +222,7 @@ public class SmithingScreenMixin extends ItemCombinerScreen<SmithingMenu>  imple
             popup.setVisible(newVisible);
         }
     }).bounds(btnX, btnY, 18, 18).build();
-        ((IScreenInvoker) this).invokeAddRenderableWidget(btn);
+        this.addRenderableWidget(btn);
         chestButtons.add(btn);
 
         // 创建弹窗，默认隐藏
@@ -279,7 +279,7 @@ public class SmithingScreenMixin extends ItemCombinerScreen<SmithingMenu>  imple
     private void clearAllPopupsAndButtons() {
         // 从屏幕中移除所有按钮
         for (Button btn : chestButtons) {
-            ((IScreenInvoker) this).invokeRemoveWidget(btn);
+            this.removeWidget(btn);
         }
         chestButtons.clear();
         popups.clear();
