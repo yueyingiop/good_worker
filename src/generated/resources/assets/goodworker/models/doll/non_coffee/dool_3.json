@@ -1,0 +1,12 @@
+{
+  "parent": "goodworker:block/non_coffee",
+  "transform": {
+    "origin": "center",
+    "rotation": [
+      0.0,
+      -0.55557024,
+      0.0,
+      0.8314696
+    ]
+  }
+}

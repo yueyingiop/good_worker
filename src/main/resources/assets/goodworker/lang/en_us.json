@@ -1,6 +1,7 @@
 {
     "item.goodworker.handheld_table": "Handheld Table",
     "block.goodworker.template_chest": "Template Chest",
+    "block.goodworker.non_coffee": "Non-Coffee",
     "container.goodworker.template_chest": "Template Chest",
     "tooltip.item.minecraft.stick.line1": "Test",
     "tooltip.block.minecraft.grass_block.line1": "Grass Block",

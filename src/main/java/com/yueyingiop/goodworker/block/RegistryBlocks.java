@@ -1,6 +1,7 @@
 package com.yueyingiop.goodworker.block;
 
 import com.yueyingiop.goodworker.GoodWorker;
+import com.yueyingiop.goodworker.sound.RegistrySounds;
 
 import net.minecraft.world.level.block.Block;
 import net.minecraftforge.registries.DeferredRegister;
@@ -15,5 +16,11 @@ public class RegistryBlocks {
         BLOCKS.register(
             "template_chest", 
             () -> new TemplateChestBlock(Block.Properties.of().strength(2.5F))
+        );
+
+    public static final RegistryObject<Block> NON_COFFEE_DOLL = 
+        BLOCKS.register(
+            "non_coffee", 
+            () -> new DollBlock(RegistrySounds.MIAO.get())
         );
 }

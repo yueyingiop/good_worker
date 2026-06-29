@@ -1,6 +1,7 @@
 {
     "item.goodworker.handheld_table": "便携台",
     "block.goodworker.template_chest": "模板箱",
+    "block.goodworker.non_coffee": "咖啡",
     "container.goodworker.template_chest": "模板箱",
     "tooltip.item.minecraft.stick.line1": "测试",
     "tooltip.block.minecraft.grass_block.line1": "草方块",

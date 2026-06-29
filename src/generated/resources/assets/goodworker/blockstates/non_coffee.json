@@ -1,0 +1,100 @@
+{
+  "variants": {
+    "rotation=0,waterlogged=false": {
+      "model": "goodworker:doll/non_coffee/dool_0"
+    },
+    "rotation=0,waterlogged=true": {
+      "model": "goodworker:doll/non_coffee/dool_0"
+    },
+    "rotation=1,waterlogged=false": {
+      "model": "goodworker:doll/non_coffee/dool_1"
+    },
+    "rotation=1,waterlogged=true": {
+      "model": "goodworker:doll/non_coffee/dool_1"
+    },
+    "rotation=10,waterlogged=false": {
+      "model": "goodworker:doll/non_coffee/dool_10"
+    },
+    "rotation=10,waterlogged=true": {
+      "model": "goodworker:doll/non_coffee/dool_10"
+    },
+    "rotation=11,waterlogged=false": {
+      "model": "goodworker:doll/non_coffee/dool_11"
+    },
+    "rotation=11,waterlogged=true": {
+      "model": "goodworker:doll/non_coffee/dool_11"
+    },
+    "rotation=12,waterlogged=false": {
+      "model": "goodworker:doll/non_coffee/dool_12"
+    },
+    "rotation=12,waterlogged=true": {
+      "model": "goodworker:doll/non_coffee/dool_12"
+    },
+    "rotation=13,waterlogged=false": {
+      "model": "goodworker:doll/non_coffee/dool_13"
+    },
+    "rotation=13,waterlogged=true": {
+      "model": "goodworker:doll/non_coffee/dool_13"
+    },
+    "rotation=14,waterlogged=false": {
+      "model": "goodworker:doll/non_coffee/dool_14"
+    },
+    "rotation=14,waterlogged=true": {
+      "model": "goodworker:doll/non_coffee/dool_14"
+    },
+    "rotation=15,waterlogged=false": {
+      "model": "goodworker:doll/non_coffee/dool_15"
+    },
+    "rotation=15,waterlogged=true": {
+      "model": "goodworker:doll/non_coffee/dool_15"
+    },
+    "rotation=2,waterlogged=false": {
+      "model": "goodworker:doll/non_coffee/dool_2"
+    },
+    "rotation=2,waterlogged=true": {
+      "model": "goodworker:doll/non_coffee/dool_2"
+    },
+    "rotation=3,waterlogged=false": {
+      "model": "goodworker:doll/non_coffee/dool_3"
+    },
+    "rotation=3,waterlogged=true": {
+      "model": "goodworker:doll/non_coffee/dool_3"
+    },
+    "rotation=4,waterlogged=false": {
+      "model": "goodworker:doll/non_coffee/dool_4"
+    },
+    "rotation=4,waterlogged=true": {
+      "model": "goodworker:doll/non_coffee/dool_4"
+    },
+    "rotation=5,waterlogged=false": {
+      "model": "goodworker:doll/non_coffee/dool_5"
+    },
+    "rotation=5,waterlogged=true": {
+      "model": "goodworker:doll/non_coffee/dool_5"
+    },
+    "rotation=6,waterlogged=false": {
+      "model": "goodworker:doll/non_coffee/dool_6"
+    },
+    "rotation=6,waterlogged=true": {
+      "model": "goodworker:doll/non_coffee/dool_6"
+    },
+    "rotation=7,waterlogged=false": {
+      "model": "goodworker:doll/non_coffee/dool_7"
+    },
+    "rotation=7,waterlogged=true": {
+      "model": "goodworker:doll/non_coffee/dool_7"
+    },
+    "rotation=8,waterlogged=false": {
+      "model": "goodworker:doll/non_coffee/dool_8"
+    },
+    "rotation=8,waterlogged=true": {
+      "model": "goodworker:doll/non_coffee/dool_8"
+    },
+    "rotation=9,waterlogged=false": {
+      "model": "goodworker:doll/non_coffee/dool_9"
+    },
+    "rotation=9,waterlogged=true": {
+      "model": "goodworker:doll/non_coffee/dool_9"
+    }
+  }
+}

@@ -1,0 +1,170 @@
+[296月2026 23:55:51.718] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatauserdev, --assetIndex, 5, --assetsDir, C:\Users\yueyi\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.4.0, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mod, goodworker, --all, --output, F:\forge_mdk\good_worker\src\generated\resources, --existing, F:\forge_mdk\good_worker\src\main\resources, --mixin.config, mixin.goodworker.json]
+[296月2026 23:55:51.726] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 21.0.11 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[296月2026 23:55:51.867] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatauserdev
+[296月2026 23:55:51.933] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/yueyi/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23128!/ Service=ModLauncher Env=CLIENT
+[296月2026 23:55:52.387] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\yueyi\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.0\f0c0b352173d0a378cbdcec9cfc4ba65899a721\javafmllanguage-1.20.1-47.4.0.jar is missing mods.toml file
+[296月2026 23:55:52.401] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\yueyi\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.0\e862740d8c84d08dbfedea412bef88fe42e727c5\lowcodelanguage-1.20.1-47.4.0.jar is missing mods.toml file
+[296月2026 23:55:52.414] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\yueyi\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.0\5719b3a297a33f877ed5dde4cb4bd75c859096af\mclanguage-1.20.1-47.4.0.jar is missing mods.toml file
+[296月2026 23:55:52.427] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\yueyi\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.0\235975dafa4309945b59c56b53f31dc5b65a6051\fmlcore-1.20.1-47.4.0.jar is missing mods.toml file
+[296月2026 23:55:53.085] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 10 dependencies adding them to mods collection
+[296月2026 23:55:55.987] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[296月2026 23:55:56.038] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatauserdev' with arguments [--gameDir, ., --assetsDir, C:\Users\yueyi\.gradle\caches\forge_gradle\assets, --assetIndex, 5, --mod, goodworker, --all, --output, F:\forge_mdk\good_worker\src\generated\resources, --existing, F:\forge_mdk\good_worker\src\main\resources]
+[296月2026 23:55:56.161] [main/WARN] [mixin/]: Reference map 'goodworker.refmap.json' for mixin.goodworker.json could not be read. If this is a development environment you can ignore this message
+[296月2026 23:55:56.639] [main/INFO] [mixin/]: Remapping refMap rhino-common-refmap.json using F:\forge_mdk\good_worker\build\createSrgToMcp\output.srg
+[296月2026 23:55:56.641] [main/INFO] [mixin/]: Remapping refMap jade.refmap.json using F:\forge_mdk\good_worker\build\createSrgToMcp\output.srg
+[296月2026 23:55:56.644] [main/INFO] [mixin/]: Remapping refMap architectury-forge-refmap.json using F:\forge_mdk\good_worker\build\createSrgToMcp\output.srg
+[296月2026 23:55:56.647] [main/INFO] [mixin/]: Remapping refMap architectury-common-refmap.json using F:\forge_mdk\good_worker\build\createSrgToMcp\output.srg
+[296月2026 23:55:56.650] [main/INFO] [mixin/]: Remapping refMap biomancy.refmap.json using F:\forge_mdk\good_worker\build\createSrgToMcp\output.srg
+[296月2026 23:55:56.659] [main/INFO] [mixin/]: Remapping refMap geckolib.refmap.json using F:\forge_mdk\good_worker\build\createSrgToMcp\output.srg
+[296月2026 23:55:56.661] [main/INFO] [mixin/]: Remapping refMap kubejs-forge-refmap.json using F:\forge_mdk\good_worker\build\createSrgToMcp\output.srg
+[296月2026 23:55:56.664] [main/INFO] [mixin/]: Remapping refMap kubejs-common-refmap.json using F:\forge_mdk\good_worker\build\createSrgToMcp\output.srg
+[296月2026 23:55:56.666] [main/WARN] [mixin/]: Reference map 'probejs-forge-refmap.json' for probejs.mixins.json could not be read. If this is a development environment you can ignore this message
+[296月2026 23:55:56.667] [main/INFO] [mixin/]: Remapping refMap probejs-common-refmap.json using F:\forge_mdk\good_worker\build\createSrgToMcp\output.srg
+[296月2026 23:55:56.670] [main/INFO] [mixin/]: Remapping refMap backend-flywheel.refmap.json using F:\forge_mdk\good_worker\build\createSrgToMcp\output.srg
+[296月2026 23:55:56.672] [main/INFO] [mixin/]: Remapping refMap flywheel.refmap.json using F:\forge_mdk\good_worker\build\createSrgToMcp\output.srg
+[296月2026 23:55:56.673] [main/INFO] [mixin/]: Remapping refMap ponder.refmap.json using F:\forge_mdk\good_worker\build\createSrgToMcp\output.srg
+[296月2026 23:55:56.676] [main/INFO] [mixin/]: Remapping refMap ponder.refmap.json using F:\forge_mdk\good_worker\build\createSrgToMcp\output.srg
+[296月2026 23:55:56.681] [main/INFO] [mixin/]: Remapping refMap create.refmap.json using F:\forge_mdk\good_worker\build\createSrgToMcp\output.srg
+[296月2026 23:55:56.683] [main/INFO] [mixin/]: Remapping refMap IBEEditor-1.20-common-refmap.json using F:\forge_mdk\good_worker\build\createSrgToMcp\output.srg
+[296月2026 23:55:57.627] [main/WARN] [mixin/]: Error loading class: mezz/modnametooltip/TooltipEventHandler (java.lang.ClassNotFoundException: mezz.modnametooltip.TooltipEventHandler)
+[296月2026 23:55:57.628] [main/WARN] [mixin/]: Error loading class: me/shedaniel/rei/impl/client/ClientHelperImpl (java.lang.ClassNotFoundException: me.shedaniel.rei.impl.client.ClientHelperImpl)
+[296月2026 23:55:57.741] [main/WARN] [mixin/]: Error loading class: xaero/map/gui/GuiMap (java.lang.ClassNotFoundException: xaero.map.gui.GuiMap)
+[296月2026 23:55:57.741] [main/WARN] [mixin/]: @Mixin target xaero.map.gui.GuiMap was not found create.mixins.json:compat.xaeros.XaeroFullscreenMapAccessor
+[296月2026 23:55:57.742] [main/WARN] [mixin/]: Error loading class: xaero/map/gui/GuiMap (java.lang.ClassNotFoundException: xaero.map.gui.GuiMap)
+[296月2026 23:55:57.742] [main/WARN] [mixin/]: @Mixin target xaero.map.gui.GuiMap was not found create.mixins.json:compat.xaeros.XaeroFullscreenMapMixin
+[296月2026 23:55:58.004] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[296月2026 23:55:59.026] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [goodworker]
+[296月2026 23:56:05.802] [modloading-worker-0/INFO] [com.simibubi.create.Create/]: Create 6.0.8 initializing! Commit hash: 1a1a9a2819b4f89f78caec41b55ed8cb222fa24b
+[296月2026 23:56:05.803] [modloading-worker-0/INFO] [com.github.franckyi.ibeeditor.common.CommonInit/]: Initializing IBE Editor - common
+[296月2026 23:56:05.947] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.0, for MC 1.20.1 with MCP 20230612.114412
+[296月2026 23:56:05.950] [modloading-worker-0/INFO] [com.github.franckyi.ibeeditor.client.ClientInit/]: Initializing IBE Editor - client
+[296月2026 23:56:05.950] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.0 Initialized
+[296月2026 23:56:06.396] [modloading-worker-0/INFO] [KubeJS/]: Loaded common.properties
+[296月2026 23:56:06.398] [modloading-worker-0/INFO] [KubeJS/]: Loaded dev.properties
+[296月2026 23:56:06.408] [modloading-worker-0/WARN] [software.bernie.geckolib.GeckoLib/]: Minecraft.getInstance() was null, could not register reload listeners
+[296月2026 23:56:06.420] [modloading-worker-0/INFO] [KubeJS Startup/]: Capturing errors for startup scripts enabled
+[296月2026 23:56:06.425] [modloading-worker-0/INFO] [KubeJS/]: Looking for KubeJS plugins...
+[296月2026 23:56:06.530] [modloading-worker-0/INFO] [KubeJS/]: Found plugin source kubejs
+[296月2026 23:56:06.576] [modloading-worker-0/WARN] [KubeJS/]: Plugin dev.latvian.mods.kubejs.integration.forge.gamestages.GameStagesIntegration does not have required mod gamestages loaded, skipping
+[296月2026 23:56:06.578] [modloading-worker-0/INFO] [KubeJS/]: Found plugin source biomancy
+[296月2026 23:56:06.901] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id architectury:sync_ids
+[296月2026 23:56:06.906] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id architectury:sync_ids
+[296月2026 23:56:06.993] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
+[296月2026 23:56:07.005] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 10.19 ms
+[296月2026 23:56:07.124] [modloading-worker-0/INFO] [KubeJS/]: Found plugin source probejs
+[296月2026 23:56:07.127] [modloading-worker-0/INFO] [KubeJS/]: Done in 702.0 ms
+[296月2026 23:56:07.327] [modloading-worker-0/INFO] [SpatialDB/Biomancy]: Registering shutdown hook...
+[296月2026 23:56:07.431] [modloading-worker-0/INFO] [Rhino Script Remapper/]: Loading Rhino Minecraft remapper...
+[296月2026 23:56:07.435] [modloading-worker-0/INFO] [dev.latvian.mods.rhino.mod.util.RhinoProperties/]: Rhino properties loaded.
+[296月2026 23:56:07.446] [modloading-worker-0/INFO] [Rhino Script Remapper/]: Loading mappings for 1.20.1
+[296月2026 23:56:07.560] [modloading-worker-0/INFO] [Rhino Script Remapper/]: Done in 0.129 s
+[296月2026 23:56:08.182] [modloading-worker-0/INFO] [KubeJS Startup/]: example.js#5: Hello, World! (Loaded startup scripts)
+[296月2026 23:56:08.184] [modloading-worker-0/INFO] [KubeJS Startup/]: Loaded script startup_scripts:example.js in 0.043 s
+[296月2026 23:56:08.185] [modloading-worker-0/INFO] [KubeJS Startup/]: Loaded 1/1 KubeJS startup scripts in 0.624 s with 0 errors and 0 warnings
+[296月2026 23:56:08.235] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id kubejs:send_data_from_client
+[296月2026 23:56:08.236] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:send_data_from_server
+[296月2026 23:56:08.238] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:paint
+[296月2026 23:56:08.238] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:add_stage
+[296月2026 23:56:08.239] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:remove_stage
+[296月2026 23:56:08.240] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:sync_stages
+[296月2026 23:56:08.240] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id kubejs:first_click
+[296月2026 23:56:08.241] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:toast
+[296月2026 23:56:08.241] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:reload_startup_scripts
+[296月2026 23:56:08.242] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:display_server_errors
+[296月2026 23:56:08.242] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id kubejs:display_client_errors
+[296月2026 23:56:09.528] [main/INFO] [KubeJS/]: Skipping minecraft:sound_event registry
+[296月2026 23:56:09.642] [main/INFO] [KubeJS/]: Skipping minecraft:fluid registry
+[296月2026 23:56:09.997] [main/INFO] [KubeJS/]: Skipping minecraft:block registry
+[296月2026 23:56:10.612] [main/INFO] [KubeJS/]: Skipping minecraft:attribute registry
+[296月2026 23:56:10.616] [main/INFO] [KubeJS/]: Skipping minecraft:mob_effect registry
+[296月2026 23:56:10.618] [main/INFO] [KubeJS/]: Skipping minecraft:particle_type registry
+[296月2026 23:56:10.667] [main/INFO] [KubeJS/]: Skipping minecraft:item registry
+[296月2026 23:56:10.772] [main/INFO] [KubeJS/]: Skipping minecraft:entity_type registry
+[296月2026 23:56:10.775] [main/INFO] [KubeJS/]: Skipping minecraft:sensor_type registry
+[296月2026 23:56:10.777] [main/INFO] [KubeJS/]: Skipping minecraft:memory_module_type registry
+[296月2026 23:56:10.778] [main/INFO] [KubeJS/]: Skipping minecraft:potion registry
+[296月2026 23:56:10.779] [main/INFO] [KubeJS/]: Skipping minecraft:game_event registry
+[296月2026 23:56:10.780] [main/INFO] [KubeJS/]: Skipping minecraft:enchantment registry
+[296月2026 23:56:10.786] [main/INFO] [KubeJS/]: Skipping minecraft:block_entity_type registry
+[296月2026 23:56:10.794] [main/INFO] [KubeJS/]: Skipping minecraft:painting_variant registry
+[296月2026 23:56:10.795] [main/INFO] [KubeJS/]: Skipping minecraft:stat_type registry
+[296月2026 23:56:10.795] [main/INFO] [KubeJS/]: Skipping minecraft:custom_stat registry
+[296月2026 23:56:10.796] [main/INFO] [KubeJS/]: Skipping minecraft:chunk_status registry
+[296月2026 23:56:10.798] [main/INFO] [KubeJS/]: Skipping minecraft:rule_test registry
+[296月2026 23:56:10.798] [main/INFO] [KubeJS/]: Skipping minecraft:rule_block_entity_modifier registry
+[296月2026 23:56:10.799] [main/INFO] [KubeJS/]: Skipping minecraft:pos_rule_test registry
+[296月2026 23:56:10.803] [main/INFO] [KubeJS/]: Skipping minecraft:menu registry
+[296月2026 23:56:10.974] [main/INFO] [KubeJS/]: Skipping minecraft:recipe_type registry
+[296月2026 23:56:10.980] [main/INFO] [KubeJS/]: Skipping minecraft:recipe_serializer registry
+[296月2026 23:56:10.994] [main/INFO] [KubeJS/]: Skipping minecraft:position_source_type registry
+[296月2026 23:56:10.995] [main/INFO] [KubeJS/]: Skipping minecraft:command_argument_type registry
+[296月2026 23:56:10.997] [main/INFO] [KubeJS/]: Skipping minecraft:villager_type registry
+[296月2026 23:56:10.997] [main/INFO] [KubeJS/]: Skipping minecraft:villager_profession registry
+[296月2026 23:56:10.998] [main/INFO] [KubeJS/]: Skipping minecraft:point_of_interest_type registry
+[296月2026 23:56:10.998] [main/INFO] [KubeJS/]: Skipping minecraft:schedule registry
+[296月2026 23:56:10.998] [main/INFO] [KubeJS/]: Skipping minecraft:activity registry
+[296月2026 23:56:10.999] [main/INFO] [KubeJS/]: Skipping minecraft:loot_pool_entry_type registry
+[296月2026 23:56:10.999] [main/INFO] [KubeJS/]: Skipping minecraft:loot_function_type registry
+[296月2026 23:56:10.999] [main/INFO] [KubeJS/]: Skipping minecraft:loot_condition_type registry
+[296月2026 23:56:11.002] [main/INFO] [KubeJS/]: Skipping minecraft:loot_number_provider_type registry
+[296月2026 23:56:11.002] [main/INFO] [KubeJS/]: Skipping minecraft:loot_nbt_provider_type registry
+[296月2026 23:56:11.003] [main/INFO] [KubeJS/]: Skipping minecraft:loot_score_provider_type registry
+[296月2026 23:56:11.003] [main/INFO] [KubeJS/]: Skipping minecraft:float_provider_type registry
+[296月2026 23:56:11.003] [main/INFO] [KubeJS/]: Skipping minecraft:int_provider_type registry
+[296月2026 23:56:11.004] [main/INFO] [KubeJS/]: Skipping minecraft:height_provider_type registry
+[296月2026 23:56:11.004] [main/INFO] [KubeJS/]: Skipping minecraft:block_predicate_type registry
+[296月2026 23:56:11.004] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/carver registry
+[296月2026 23:56:11.005] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/feature registry
+[296月2026 23:56:11.008] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/structure_processor registry
+[296月2026 23:56:11.009] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/structure_placement registry
+[296月2026 23:56:11.009] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/structure_piece registry
+[296月2026 23:56:11.010] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/structure_type registry
+[296月2026 23:56:11.010] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/placement_modifier_type registry
+[296月2026 23:56:11.011] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/block_state_provider_type registry
+[296月2026 23:56:11.011] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/foliage_placer_type registry
+[296月2026 23:56:11.012] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/trunk_placer_type registry
+[296月2026 23:56:11.012] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/root_placer_type registry
+[296月2026 23:56:11.013] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/tree_decorator_type registry
+[296月2026 23:56:11.013] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/feature_size_type registry
+[296月2026 23:56:11.014] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/biome_source registry
+[296月2026 23:56:11.014] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/chunk_generator registry
+[296月2026 23:56:11.015] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/material_condition registry
+[296月2026 23:56:11.015] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/material_rule registry
+[296月2026 23:56:11.017] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/density_function_type registry
+[296月2026 23:56:11.017] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/structure_pool_element registry
+[296月2026 23:56:11.018] [main/INFO] [KubeJS/]: Skipping minecraft:cat_variant registry
+[296月2026 23:56:11.018] [main/INFO] [KubeJS/]: Skipping minecraft:frog_variant registry
+[296月2026 23:56:11.019] [main/INFO] [KubeJS/]: Skipping minecraft:banner_pattern registry
+[296月2026 23:56:11.019] [main/INFO] [KubeJS/]: Skipping minecraft:instrument registry
+[296月2026 23:56:11.019] [main/INFO] [KubeJS/]: Skipping minecraft:decorated_pot_patterns registry
+[296月2026 23:56:11.024] [main/INFO] [KubeJS/]: Skipping minecraft:creative_mode_tab registry
+[296月2026 23:56:11.032] [main/INFO] [KubeJS/]: Skipping biomancy:bio_forge_tab registry
+[296月2026 23:56:11.034] [main/INFO] [KubeJS/]: Skipping biomancy:serum registry
+[296月2026 23:56:11.035] [main/INFO] [KubeJS/]: Skipping create:arm_interaction_point_type registry
+[296月2026 23:56:11.036] [main/INFO] [KubeJS/]: Skipping create:contraption_type registry
+[296月2026 23:56:11.036] [main/INFO] [KubeJS/]: Skipping create:display_source registry
+[296月2026 23:56:11.038] [main/INFO] [KubeJS/]: Skipping create:display_target registry
+[296月2026 23:56:11.040] [main/INFO] [KubeJS/]: Skipping create:fan_processing_type registry
+[296月2026 23:56:11.040] [main/INFO] [KubeJS/]: Skipping create:item_attribute_type registry
+[296月2026 23:56:11.041] [main/INFO] [KubeJS/]: Skipping create:mounted_fluid_storage_type registry
+[296月2026 23:56:11.043] [main/INFO] [KubeJS/]: Skipping create:mounted_item_storage_type registry
+[296月2026 23:56:11.052] [main/INFO] [KubeJS/]: Skipping create:potato_projectile/block_hit_action registry
+[296月2026 23:56:11.054] [main/INFO] [KubeJS/]: Skipping create:potato_projectile/entity_hit_action registry
+[296月2026 23:56:11.054] [main/INFO] [KubeJS/]: Skipping create:potato_projectile/render_mode registry
+[296月2026 23:56:11.056] [main/INFO] [KubeJS/]: Skipping forge:biome_modifier_serializers registry
+[296月2026 23:56:11.061] [main/INFO] [KubeJS/]: Skipping forge:display_contexts registry
+[296月2026 23:56:11.063] [main/INFO] [KubeJS/]: Skipping forge:entity_data_serializers registry
+[296月2026 23:56:11.064] [main/INFO] [KubeJS/]: Skipping forge:fluid_type registry
+[296月2026 23:56:11.066] [main/INFO] [KubeJS/]: Skipping forge:global_loot_modifier_serializers registry
+[296月2026 23:56:11.067] [main/INFO] [KubeJS/]: Skipping forge:holder_set_type registry
+[296月2026 23:56:11.072] [main/INFO] [KubeJS/]: Skipping forge:structure_modifier_serializers registry
+[296月2026 23:56:11.073] [main/INFO] [KubeJS/]: Skipping minecraft:worldgen/biome registry
+[296月2026 23:56:11.205] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/yueyi/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_official_1.20.1/forge-1.20.1-47.4.0_mapped_official_1.20.1-recomp.jar%23191!/assets/.mcassetsroot' uses unexpected schema
+[296月2026 23:56:11.208] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/yueyi/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.0_mapped_official_1.20.1/forge-1.20.1-47.4.0_mapped_official_1.20.1-recomp.jar%23191!/data/.mcassetsroot' uses unexpected schema
+[296月2026 23:56:11.836] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block Models: goodworker
+[296月2026 23:56:11.862] [main/INFO] [net.minecraft.data.DataGenerator/]: Block Models: goodworker finished after 25 ms
+[296月2026 23:56:11.862] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block States: goodworker
+[296月2026 23:56:11.964] [main/INFO] [net.minecraft.data.DataGenerator/]: Block States: goodworker finished after 101 ms
+[296月2026 23:56:11.964] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 129 ms
+[296月2026 23:56:11.981] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 17, old count: 17, new count: 18, removed stale: 0, written: 0
+                                                                                                                                                                                                                                                                                                                                     [296月2026 23:57:20.878] [JEI Config File Watcher/INFO] [mezz.jei.common.config.file.FileWatcherThread/]: Failed to re-watch directory F:\forge_mdk\good_worker\run-data\config\jei. It may have been deleted.

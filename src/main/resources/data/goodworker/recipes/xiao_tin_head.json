@@ -7,10 +7,10 @@
     ],
     "key": {
         "T": {
-            "item": "minecraft:turtle_helmet"
+            "item": "minecraft:honey_bottle"
         },
         "H": {
-            "item": "minecraft:zombie_head"
+            "item": "minecraft:skeleton_skull"
         }
     },
     "result": {

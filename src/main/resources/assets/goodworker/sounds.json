@@ -4,5 +4,11 @@
             "goodworker:flare"
         ],
         "subtitle": "subtitles.goodworker.flare"
+    },
+    "miao": {
+        "sounds": [
+            "goodworker:miao"
+        ],
+        "subtitle": "subtitles.goodworker.miao"
     }
 }

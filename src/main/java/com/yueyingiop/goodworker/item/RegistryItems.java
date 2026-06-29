@@ -45,4 +45,10 @@ public class RegistryItems {
             RegistryBlocks.TEMPLATE_CHEST.get(),
             new Item.Properties()
         ));
+
+    public static final RegistryObject<Item> NON_COFFEE = 
+        ITEMS.register("non_coffee", () -> new DollBlockItem(
+            RegistryBlocks.NON_COFFEE_DOLL.get(),
+            new Item.Properties()
+        ));
 }

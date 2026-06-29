@@ -2,6 +2,7 @@ package com.yueyingiop.goodworker.handler;
 
 import com.yueyingiop.goodworker.Config;
 import com.yueyingiop.goodworker.GoodWorker;
+import com.yueyingiop.goodworker.sound.RegistrySounds;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
@@ -47,7 +48,7 @@ public class SunEventHandler {
     private static void playFlareMusic(Minecraft mc) {
         // 播放自定义音乐（耀斑）
         mc.getMusicManager().stopPlaying();
-        mc.getSoundManager().play(SimpleSoundInstance.forMusic(GoodWorker.FLARE.get()));
+        mc.getSoundManager().play(SimpleSoundInstance.forMusic(RegistrySounds.FLARE.get()));
     }
 
 }
